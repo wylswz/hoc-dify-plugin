@@ -1,14 +1,14 @@
 identity:
   author: "wyl"
-  name: "lxj"
+  name: "HOC"
   label:
-    en_US: "lxj"
-    zh_Hans: "lxj"
-    pt_BR: "lxj"
+    en_US: "hoc"
+    zh_Hans: "老乡鸡"
+    pt_BR: "hoc"
   description:
-    en_US: "laoxiangji"
-    zh_Hans: "laoxiangji"
-    pt_BR: "laoxiangji"
+    en_US: "hoc"
+    zh_Hans: "hoc"
+    pt_BR: "hoc"
   icon: "icon.png"
 
 #########################################################################################
@@ -54,7 +54,6 @@ identity:
 #         en_US: "Access Token"
 
 tools:
-  - tools/lxj.yaml
   - tools/list_recipes.yaml
   - tools/get_recipe_details.yaml
 extra:

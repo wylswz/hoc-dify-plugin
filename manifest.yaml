@@ -1,13 +1,21 @@
 version: 0.0.1
 type: plugin
-author: wyl
-name: lxj
+author: yunlu
+name: hoc
 label:
-  en_US: Lao Xiang Ji
+  en_US: HOC
   zh_Hans: 老乡鸡
 description:
-  en_US: laoxiangji
-  zh_Hans: laoxiangji
+  en_US: |
+    Home Original Chicken Co. Ltd
+    is a Chinese fast food chain headquartered in Hefei, Anhui.
+    Shu Congxuan founded the company and, as of 2013, is its director. 
+    As of that year, it was the largest fast-food company in Anhui Province. As of 2024, 
+    the company has 1404 restaurants nationwide.
+  zh_Hans: |
+    老乡鸡,2012年前称肥西老母鸡,是一家发源于中国安徽省的连锁快餐企业,
+    1982年创立于肥西县其招牌菜品为“肥西老母鸡汤”。老乡鸡现今在全国拥有1000多家直营门店,
+    主要分布在安徽省、江苏省、湖北省，在河南、上海、浙江、深圳、北京也有少量分布。
 icon: icon.png
 icon_dark: icon-dark.png
 resource:
