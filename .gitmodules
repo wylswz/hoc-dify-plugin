@@ -1,0 +1,3 @@
+[submodule "cooklikehoc"]
+	path = cooklikehoc
+	url = https://github.com/wylswz/CookLikeHOC.git
