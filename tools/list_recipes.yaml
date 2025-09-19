@@ -1,0 +1,44 @@
+identity:
+  name: "list_recipes"
+  author: "wyl"
+  label:
+    en_US: "List Menu Recipes"
+    zh_Hans: "列出菜单食谱"
+    pt_BR: "Listar Receitas do Menu"
+description:
+  human:
+    en_US: "List all available recipes from the menu, optionally filtered by category"
+    zh_Hans: "列出菜单中所有可用的食谱，可按分类筛选"
+    pt_BR: "Listar todas as receitas disponíveis do menu, opcionalmente filtradas por categoria"
+  llm: "List available menu recipes with optional category filtering"
+parameters:
+  - name: category
+    type: string
+    required: false
+    label:
+      en_US: Category
+      zh_Hans: 分类
+      pt_BR: Categoria
+    human_description:
+      en_US: "Filter recipes by category (e.g., 主食, 炒菜, 汤). Leave empty to list all recipes."
+      zh_Hans: "按分类筛选食谱（如：主食、炒菜、汤）。留空则列出所有食谱。"
+      pt_BR: "Filtrar receitas por categoria. Deixe vazio para listar todas as receitas."
+    llm_description: "Optional category filter for recipes. Common categories include 主食 (staples), 炒菜 (stir-fry), 汤 (soup), etc."
+    form: llm
+  - name: limit
+    type: number
+    required: false
+    default: 20
+    label:
+      en_US: Limit
+      zh_Hans: 限制数量
+      pt_BR: Limite
+    human_description:
+      en_US: "Maximum number of recipes to return (default: 20)"
+      zh_Hans: "返回的最大食谱数量（默认：20）"
+      pt_BR: "Número máximo de receitas para retornar (padrão: 20)"
+    llm_description: "Maximum number of recipes to return in the response"
+    form: llm
+extra:
+  python:
+    source: tools/list_recipes.py

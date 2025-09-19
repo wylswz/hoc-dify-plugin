@@ -1,0 +1,30 @@
+identity:
+  name: "get_recipe_details"
+  author: "wyl"
+  label:
+    en_US: "Get Recipe Details"
+    zh_Hans: "获取食谱详情"
+    pt_BR: "Obter Detalhes da Receita"
+description:
+  human:
+    en_US: "Get detailed information about a specific recipe including ingredients and cooking steps"
+    zh_Hans: "获取特定食谱的详细信息，包括配料和烹饪步骤"
+    pt_BR: "Obter informações detalhadas sobre uma receita específica, incluindo ingredientes e etapas de cozimento"
+  llm: "Retrieve detailed recipe information including ingredients, cooking steps, and other details"
+parameters:
+  - name: recipe_name
+    type: string
+    required: true
+    label:
+      en_US: Recipe Name
+      zh_Hans: 食谱名称
+      pt_BR: Nome da Receita
+    human_description:
+      en_US: "The exact name of the recipe to get details for"
+      zh_Hans: "要获取详情的食谱的确切名称"
+      pt_BR: "O nome exato da receita para obter detalhes"
+    llm_description: "The exact name of the recipe to retrieve detailed information for"
+    form: llm
+extra:
+  python:
+    source: tools/get_recipe_details.py

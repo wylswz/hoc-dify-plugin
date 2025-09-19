@@ -55,6 +55,8 @@ identity:
 
 tools:
   - tools/lxj.yaml
+  - tools/list_recipes.yaml
+  - tools/get_recipe_details.yaml
 extra:
   python:
     source: provider/lxj.py
