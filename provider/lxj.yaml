@@ -9,7 +9,7 @@ identity:
     en_US: "laoxiangji"
     zh_Hans: "laoxiangji"
     pt_BR: "laoxiangji"
-  icon: "icon.svg"
+  icon: "icon.png"
 
 #########################################################################################
 # If you want to support OAuth, you can uncomment the following code.
